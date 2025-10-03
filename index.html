@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Card Editor</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <div class="header">
+                <h1>💍 Wedding Card Editor</h1>
+                <p>Design your perfect wedding invitation</p>
+            </div>
+            <div class="preview-container">
+                <div class="swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="card-canvas card-1" data-card="1">
+                                <div class="text-element" style="left:50%; top:20%; transform:translate(-50%,-50%); font-size:32px; font-weight:bold; color:#ff0000; text-align:center;">
+                                    You're Invited 
+                                </div>
+                                <div class="text-element" style="left:50%; top:50%; transform:translate(-50%,-50%); font-size:24px; color:#555; text-align:center;">
+                                    John & Jane getting married! 
+                                   
+
+                                </div>
+                                <div class="text-element" style="left:50%; top:70%; transform:translate(-50%,-50%); font-size:18px; color:#777; text-align:center;">December 25, 2025</div>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="card-canvas card-2" data-card="2">
+                                <div class="text-element" style="left:50%; top:30%; transform:translate(-50%,-50%); font-size:28px; font-weight:bold; color:#2c3e50; text-align:center;">Save The Date</div>
+                                <div class="text-element" style="left:50%; top:60%; transform:translate(-50%,-50%); font-size:20px; color:#34495e; text-align:center;">Venue: Grand Hall</div>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="swiper-slide">
+                            <div class="card-canvas card-3" data-card="3">
+                                <div class="text-element" style="left:50%; top:40%; transform:translate(-50%,-50%); font-size:26px; font-weight:bold; color:white; text-align:center;">Join Us</div>
+                                <div class="text-element" style="left:50%; top:65%; transform:translate(-50%,-50%); font-size:18px; color:white; text-align:center;">For a celebration of love</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="controls-header">
+                <h2>✨ Edit Card</h2>
+                <button class="add-text-btn" onclick="addNewText()">+ Add Text</button>
+                <button class="export-btn" onclick="exportCard()">📥 Export Card</button>
+            </div>
+            <div class="controls-content" id="controlsContent">
+                <div class="no-selection">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                        <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                    </svg>
+                    <p>Select a text element to edit its properties</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
